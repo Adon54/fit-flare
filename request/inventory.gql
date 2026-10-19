@@ -1,0 +1,17 @@
+query GetVariantInventory($variantId: ID!) {
+  productVariant(id: $variantId) {
+    inventoryItem {
+      inventoryLevels(first: 10) {
+        edges {
+          node {
+            id
+            quantities(names: ["available"]) {
+              name
+              quantity
+            }
+          }
+        }
+      }
+    }
+  }
+}

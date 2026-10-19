@@ -1,0 +1,29 @@
+query GetProduct($id: ID!) {
+  product(id: $id) {
+    handle
+    title
+    descriptionHtml
+
+    featuredImage {
+      url
+    }
+    variants(first: 10) {
+      nodes {
+        id
+
+        image {
+          url
+        }
+
+        price {
+          amount
+        }
+
+        selectedOptions {
+          name
+          value
+        }
+      }
+    }
+  }
+}

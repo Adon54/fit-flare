@@ -1,0 +1,33 @@
+query GetCollection($handle: String!) {
+  collection(handle: $handle) {
+    title
+    products(first: 10) {
+      edges {
+        node {
+          id
+          handle
+          title
+          featuredImage {
+            url
+          }
+          variants(first: 10) {
+            nodes {
+              id
+              price {
+                amount
+              }
+              image {
+                url
+              }
+              selectedOptions {
+                name
+                value
+              }
+              quantityAvailable
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,123 @@
+.favourites-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+}
+
+.favourites {
+  position: fixed;
+  top: 0;
+  right: 5%;
+  width: 40%;
+  max-width: 40rem;
+  height: 65vh;
+  background: #111;
+  color: #fff;
+  z-index: 50;
+  transform: translateY(-100%);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  padding: 1rem;
+  gap: 1rem;
+}
+
+@media (max-width: 1000px) {
+  .favourites {
+    width: 55%;
+    max-width: 45rem;
+  }
+}
+@media (max-width: 650px) {
+  .favourites {
+    width: 75%;
+    max-width: none;
+  }
+}
+@media (max-width: 300px) {
+  .favourites {
+    width: 80%;
+  }
+}
+
+.favourites.open {
+  transform: translateY(calc(0% + 10vh));
+  opacity: 1;
+}
+
+@media (max-width: 500px) {
+  .favourites.open {
+    transform: translateY(calc(0% + 8vh));
+  }
+}
+
+.fav-content {
+  padding: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  overflow-x: hidden;
+  overflow-y: auto;
+  background: #1c1c1c;
+}
+
+.fav-image {
+  width: 8rem;
+  height: 8rem;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.favourite-detail {
+  flex: 1;
+  display: grid;
+  grid-template-areas:
+    'title title'
+    'price heart';
+  gap: 1rem;
+}
+
+.fav-title {
+  grid-area: title;
+  font-size: 1.5rem;
+}
+
+.fav-price {
+  grid-area: price;
+  text-align: center;
+  font-size: 1.8rem;
+  color: powderblue;
+}
+
+.fill-fav {
+  grid-area: heart;
+  text-align: center;
+  font-size: 2rem;
+  color: orangered;
+  width: 2rem;
+  margin: 0 auto;
+}
+
+.fill-fav::before {
+  cursor: pointer;
+}
+
+@media (max-width: 500px) {
+  .fav-content {
+    gap: 1.5rem;
+  }
+  .fav-image {
+    width: 10rem;
+    height: 10rem;
+  }
+  .fav-title {
+    font-size: 2.4rem;
+  }
+  .fav-price {
+    font-size: 2.6rem;
+  }
+  .fill-fav {
+    font-size: 3rem;
+  }
+}

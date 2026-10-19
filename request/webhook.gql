@@ -1,0 +1,16 @@
+mutation {
+  webhookSubscriptionCreate(
+    topic: ORDERS_CREATE
+    webhookSubscription: {
+      callbackUrl: "https://yourdomain.com/api/webhooks/orders/create"
+      format: JSON
+    }
+  ) {
+    webhookSubscription {
+      id
+    }
+    userErrors {
+      message
+    }
+  }
+}

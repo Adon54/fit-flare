@@ -1,0 +1,17 @@
+query GetSelectedProducts($ids: [ID!]!) {
+  nodes(ids: $ids) {
+    ... on Product {
+      title
+      featuredImage {
+        url
+        altText
+      }
+      priceRange {
+        minVariantPrice {
+          amount
+          currencyCode
+        }
+      }
+    }
+  }
+}

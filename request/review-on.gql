@@ -1,0 +1,11 @@
+query GetProducts($ids: [ID!]!) {
+  nodes(ids: $ids) {
+    ... on Product {
+      productType
+      title
+      featuredImage {
+        url
+      }
+    }
+  }
+}

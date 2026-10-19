@@ -1,0 +1,107 @@
+.review-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid darkorange;
+  padding-top: 3rem;
+}
+
+.review-heading {
+  font-size: 4.5rem;
+  color: darkorange;
+  align-self: center;
+  margin-bottom: 3rem;
+  text-shadow: -2px -2px 3px #000;
+  letter-spacing: 1px;
+}
+
+.review-box h4 {
+  font-size: 2.5rem;
+}
+
+.rating-heading {
+  width: 8rem;
+  margin-right: 2rem;
+  color: #333333;
+}
+
+.rating-stars {
+  font-size: 2.5rem;
+  display: flex;
+  align-items: center;
+  margin-bottom: 2rem;
+  color: orange;
+}
+
+.rating-stars i {
+  cursor: pointer;
+}
+
+.comment-container {
+  margin-bottom: 2rem;
+}
+
+.comment-heading {
+  color: #333333;
+  margin-bottom: 1rem;
+}
+
+.comment-box {
+  padding: 1rem;
+  width: 100%;
+  height: 10rem;
+  font-size: 2rem;
+  max-height: 20rem;
+}
+
+@media (max-width: 800px) {
+  .comment-box {
+    height: 20rem;
+    max-height: none;
+  }
+}
+@media (max-width: 500px) {
+  .comment-box {
+    height: 25rem;
+    font-size: 3rem;
+  }
+}
+
+.review-up-btn {
+  min-width: 15rem;
+  font-size: 2rem;
+  align-self: center;
+  background: darkorange;
+  border: none;
+  padding: 1rem;
+  border-radius: 10px;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+  box-shadow: -2px -2px 4px #000;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.review-up-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: -3px -3px 6px #000;
+}
+.review-up-btn:active {
+  transform: translate(-1px, -1px);
+  box-shadow: -1.5px -1.5px 5px #000;
+}
+
+@media (max-width: 500px) {
+  .review-heading {
+    font-size: 5rem;
+    text-shadow: -1px -1px 3px #000;
+  }
+  .review-box h4,
+  .rating-stars {
+    font-size: 3rem;
+  }
+  .review-up-btn {
+    font-size: 3rem;
+    padding: 1.5rem;
+  }
+}

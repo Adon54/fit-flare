@@ -1,0 +1,65 @@
+.notice-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.notice-box {
+  background: #111;
+  color: #fff;
+  padding: 1.5rem;
+  width: 360px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 1.5rem;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.notice-password {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #1a1a1a;
+  padding: 0.6rem;
+  margin: 1.5rem 0;
+  border-radius: 6px;
+  width: 100%;
+}
+
+.copy-btn {
+  background: none;
+  border: none;
+  color: #00e5ff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 1.6rem;
+}
+
+.notice-done {
+  width: 50%;
+  padding: 0.6rem;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  background: darkcyan;
+  color: aliceblue;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+.notice-done:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 2px 2px 4px aliceblue;
+}
+.notice-done:active {
+  transform: translate(-1px, -1px);
+  box-shadow: 1px 1px 3px aliceblue;
+}
